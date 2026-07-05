@@ -1,0 +1,10 @@
+ipykernel 
+numpy 
+pandas
+matplotlib
+seaborn
+flask
+scikit-learn
+statsmodels
+flask 
+
